@@ -15,8 +15,8 @@ onload = () => {
 
             var letterLines = [
             "Chúc mừng Ngày Phụ nữ Việt Nam 20/10!",
-            "Chúc người đẹp của con luôn mạnh khỏe, luôn trẻ trung xinh đẹp ",
-            "Đặc biệt là trong túi lúc nào cũng có tiền và trong lòng có con hẹ hẹ"
+            "Mình xin chúc các bạn nữ luôn mạnh khỏe, luôn trẻ trung xinh đẹp,gặp được nhiều điều trong cuộc sống và đặc biệt hơn là sớm đạt ước mơ của mình. ",
+            "Cuối cùng là xin chúc các bạn nữ trong túi lúc nào cũng có tiền và trong lòng có mình hẹ hẹ"
         ];
 
 
